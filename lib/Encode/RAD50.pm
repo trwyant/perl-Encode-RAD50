@@ -71,7 +71,7 @@ use warnings;
 
 use parent qw{ Encode::Encoding };
 
-our $VERSION = '0.018';
+our $VERSION = '0.018_01';
 
 use Carp;
 use Encode qw{:fallback_all};
